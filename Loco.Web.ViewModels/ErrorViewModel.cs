@@ -1,5 +1,5 @@
-namespace Loco.Web.Models
-{
+﻿namespace Loco.Web.ViewModels
+    {
     public class ErrorViewModel
     {
         public string? RequestId { get; set; }

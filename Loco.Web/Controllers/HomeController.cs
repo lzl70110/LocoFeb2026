@@ -1,17 +1,14 @@
-using System.Diagnostics;
-using Loco.Web.Models;
+﻿using System.Diagnostics;
+using Loco.Web.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Loco.Web.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
+         
 
-        public HomeController(ILogger<HomeController> logger)
-        {
-            _logger = logger;
-        }
+         
 
         public IActionResult Index()
         {

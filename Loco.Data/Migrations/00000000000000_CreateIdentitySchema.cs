@@ -2,7 +2,7 @@
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 
-namespace Loco.Web.Data.Migrations
+namespace Loco.Data.Migrations
 {
     public partial class CreateIdentitySchema : Migration
     {
